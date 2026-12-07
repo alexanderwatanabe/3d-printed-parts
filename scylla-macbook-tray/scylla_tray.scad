@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2026 Alexander Watanabe
+// SPDX-License-Identifier: CERN-OHL-S-2.0
+// Source: https://github.com/alexanderwatanabe/3d-printed-parts
+
 // Scylla keyboard tray for the 14-inch MacBook Pro. All dimensions in mm.
 // Axes in use: x=0 laptop center; y=0 MacBook front edge, +y toward the screen; z=0 desk.
 
