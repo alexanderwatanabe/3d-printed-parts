@@ -22,5 +22,10 @@ Needs 21 square silicone buttons, 12.5 x 12.5 x 6.5 mm: 8 palm rest, 4 lip, 9 de
 
 ## Change it
 
-The model is Python ([build123d](https://github.com/gumyr/build123d)). Edit the measurements at the top of
-`scylla_tray.py`, then run `uv run scylla_tray.py` to rebuild `print/`.
+Open `scylla_tray.scad` in OpenSCAD, edit the measurements at the top (or in the Customizer), and set `part`
+to `tray` or `test-strip` before exporting. From a terminal:
+
+```sh
+openscad -D 'part="tray"' -o print/tray.stl scylla_tray.scad
+openscad -D 'part="test-strip"' -o print/test-strip.stl scylla_tray.scad
+```
